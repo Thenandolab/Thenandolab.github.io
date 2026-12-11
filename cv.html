@@ -1,164 +1,2448 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>Fernando Aguilar Ortega</title>
-     Required meta tags 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <link rel="icon" href="./resources/icon.png">
 
-     Bootstrap CSS 
-    <link rel="stylesheet" href="./css/bootstrap.min.css">
-    <link rel="stylesheet" href="./css/custom.css">
-  <body>
-    <header>
-      <nav class="navbar navbar-expand-md navbar-dark fixed-top" style="background-color:#0c3d85">
-        <a class="navbar-brand brand" href="index.html"><h4>Fernando Aguilar Ortega</h4></a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse nav-image" id="navbarCollapse">
-          <ul class="navbar-nav mr-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="research.html">Research </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="publications.html">Publications </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="cv.html">CV </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="teaching.html">Teaching </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="mentoring.html">Mentoring </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="diversity.html">Diversity </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="resources.html">Resources </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact </a>
-            </li>
-          </ul>
-          <a href ="https://twin-cities.umn.edu/"><img class="form-inline mt-2 mt-md-0" src="./resources/M-print.png"></img></a>
-        </div>
-      </nav>
-    </header>
+<head>
 
-      <div class="topborder">
-      </div>
-      <div class="container">
-        <h1><strong>Fernando Aguilar Ortega</strong></h1>
-        <p><strong><a href="/resources/cv-pdf.pdf" download="F_Ortega_CV">(Download as PDF)</a></strong></p>
-        <hr>        
-       
-      <h2>Education</h2>
-<ul style="list-style-type: none;">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">Minnesota Inclusive Neuroscience Development Scholars (MINDS) Program, Minneapolis, MN</span><br>
-        <span style="font-family: 'Arial', Courier, monospace;">Two year post-baccalaureate program in neuroscience: July 2022 - Present</span><br>
-        Conducting substantial laboratory research that encourages both intellectual and technical growth, facilitating confidence in lab settings.<br>
-        Gaining hands-on experience in delivering research outcomes through poster presentations, oral presentations, and publications.<br>
-        Receiving individualized mentorship and professional skill development with the goal of becoming a future leader in neuroscience.<br>
-        Aiming to increase access to meaningful research experiences and develop skills necessary for a successful career in neuroscience.</li>
-    <br>
+  <meta name="description"
+    content="Curriculum vitae of Fernando Aguilar Ortega, Neuroscience Ph.D. Candidate at Baylor College of Medicine. Research interests include neuroanatomy, brain connectivity, diffusion MRI, and psychosis.">
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">University of Washington eScience Institute, Seattle, Washington</span><br>
-        <span style="font-family: 'Arial', Courier, monospace;">Neurohackademy - Intensive dMRI summer course: August 7-18, 2023</span><br>
-        Developed expertise in using various technologies for the analysis of human neuroscience data, with a focus on the shareability and reproducibility of results.<br>
-        Immersed myself in a robust learning experience through active participation in hands-on lectures, in-depth Q&A discussions.</li>
-    <br>
+  <meta name="author" content="Fernando Aguilar Ortega">
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">DIPY Online Workshop 2023, Virtual</span><br>
-        <span style="font-family: 'Arial', Courier, monospace;">Diffusion Imaging in Python program: April 24-28, 2023</span><br>
-        Engaged in a comprehensive online workshop, designed to sharpen skills and deepen knowledge in the realm of structural and diffusion imaging.<br>
-        Reinforced theoretical foundations and practical applications of diffusion imaging, enhancing expertise in key areas such as diffusion theory, data pre-processing, and fiber tracking.<br>
-        Enriched professional network through meaningful interactions with like-minded peers, fostering collaborative relationships in the field.</li>
-    <br>
+  <title>Curriculum Vitae | Fernando Aguilar Ortega</title>
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">St. Olaf College, Northfield, MN</span><br>
-        <span style="font-family: 'Arial', Courier, monospace;">Bachelor of Arts in Biology and Psychology Neuroscience Concentration: Fall 2018 - Spring 2022</span><br>
-        Successfully completed an interdisciplinary course load, deepening understanding of biological and psychological principles and their intersection within neuroscience.<br>
-        Undertook intensive laboratory coursework, developing practical skills in scientific experimentation and data analysis.<br>
-        Enhanced understanding of neuropsychiatric disorders through a concentration in neuroscience, setting the groundwork for future research ambitions.</li>
+  <link rel="icon" href="./resources/icon.png">
 
-</ul>
+  <style>
+
+    /* ========================================
+       GLOBAL STYLES
+    ======================================== */
+
+    :root {
+      --navy: #0c3d85;
+      --dark-navy: #082650;
+      --blue: #2563a6;
+      --light-blue: #edf4fb;
+      --background: #f5f7fa;
+      --white: #ffffff;
+      --text: #243247;
+      --muted: #64748b;
+      --border: #dce3ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--navy);
+      text-decoration: none;
+      transition: 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--blue);
+      text-decoration: underline;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #74a8ec;
+      outline-offset: 4px;
+    }
+
+    h1, h2, h3, h4, p {
+      margin-top: 0;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* ========================================
+       NAVIGATION BAR
+    ======================================== */
+
+    .navbar {
+      background: var(--navy);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-container {
+      max-width: 1450px;
+      margin: auto;
+      padding: 16px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .brand {
+      color: white;
+      font-size: 19px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .brand:hover {
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.80);
+      font-size: 14px;
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: white;
+      text-decoration: none;
+      border-bottom-color: white;
+    }
+
+    .menu-toggle {
+      display: none;
+      color: white;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-radius: 5px;
+      padding: 7px 12px;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    /* ========================================
+       HERO HEADER
+    ======================================== */
+
+    .hero {
+      background: linear-gradient(
+        125deg,
+        var(--dark-navy),
+        var(--navy)
+      );
+      color: white;
+      padding: 70px 25px 75px;
+    }
+
+    .hero-inner {
+      max-width: 1150px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 35px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: #b9d4f6;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.2;
+      font-weight: 650;
+      letter-spacing: -1.5px;
+      margin-bottom: 15px;
+    }
+
+    .hero-position {
+      font-size: 20px;
+      margin-bottom: 4px;
+      color: #e5efff;
+    }
+
+    .hero-affiliation {
+      font-size: 16px;
+      color: #c0d5ef;
+      margin-bottom: 18px;
+    }
+
+    .hero-affiliation a {
+      color: inherit;
+    }
+
+    .hero-location {
+      font-size: 14px;
+      color: #c0d5ef;
+      margin: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 185px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 7px;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      transition: 0.2s ease;
+    }
+
+    .button:hover {
+      text-decoration: none;
+      transform: translateY(-2px);
+    }
+
+    .button-primary {
+      background: white;
+      color: var(--navy);
+    }
+
+    .button-primary:hover {
+      background: #eaf2fc;
+    }
+
+    .button-secondary {
+      color: white;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .button-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+    }
+
+    /* ========================================
+       MAIN PAGE LAYOUT
+    ======================================== */
+
+    .page-layout {
+      max-width: 1200px;
+      margin: 40px auto 60px;
+      padding: 0 25px;
+      display: grid;
+      grid-template-columns: 225px minmax(0, 1fr);
+      gap: 35px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 100px;
+    }
+
+    .sidebar-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .sidebar-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .section-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .section-links li {
+      margin-bottom: 5px;
+    }
+
+    .section-links a {
+      display: block;
+      padding: 8px 10px;
+      color: var(--text);
+      font-size: 14px;
+      border-radius: 5px;
+    }
+
+    .section-links a:hover {
+      background: var(--light-blue);
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .section-links a.current {
+      background: var(--light-blue);
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .sidebar-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .cv-section {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 32px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.015);
+    }
+
+    .section-title {
+      font-size: 23px;
+      font-weight: 650;
+      color: var(--navy);
+      letter-spacing: -0.5px;
+      margin-bottom: 25px;
+      padding-bottom: 13px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* ========================================
+       RESEARCH PROFILE
+    ======================================== */
+
+    .profile-text {
+      font-size: 15px;
+      color: #435268;
+      margin-bottom: 20px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: var(--light-blue);
+      color: var(--navy);
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    /* ========================================
+       CV TIMELINE
+    ======================================== */
+
+    .timeline {
+      border-left: 2px solid var(--border);
+      padding-left: 25px;
+      margin-left: 5px;
+    }
+
+    .entry {
+      position: relative;
+      padding-bottom: 25px;
+      margin-bottom: 25px;
+      border-bottom: 1px solid #edf0f5;
+    }
+
+    .entry:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+
+    .entry::before {
+      content: "";
+      position: absolute;
+      left: -33px;
+      top: 8px;
+      width: 12px;
+      height: 12px;
+      background: var(--navy);
+      border: 3px solid white;
+      border-radius: 50%;
+      box-shadow: 0 0 0 1px var(--navy);
+    }
+
+    .entry-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 5px 20px;
+      margin-bottom: 5px;
+    }
+
+    .entry-title {
+      font-size: 17px;
+      font-weight: 650;
+      color: var(--text);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .date {
+      font-size: 12px;
+      color: var(--navy);
+      font-weight: 600;
+      background: var(--light-blue);
+      padding: 3px 10px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .entry-role {
+      font-size: 15px;
+      color: var(--navy);
+      font-weight: 500;
+      margin-bottom: 2px;
+    }
+
+    .entry-location {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .entry p:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-description {
+      padding-left: 18px;
+      margin: 10px 0 0;
+      color: #435268;
+      font-size: 14px;
+    }
+
+    .entry-description li {
+      padding-left: 4px;
+      margin-bottom: 7px;
+    }
+
+    /* ========================================
+       PUBLICATIONS
+    ======================================== */
+
+    .publication {
+      padding: 23px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .publication:first-of-type {
+      padding-top: 0;
+    }
+
+    .publication:last-of-type {
+      border-bottom: none;
+    }
+
+    .publication-year {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .publication-title {
+      color: var(--text);
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+
+    .publication-authors {
+      font-size: 14px;
+      color: #435268;
+      margin-bottom: 5px;
+    }
+
+    .publication-authors strong {
+      color: var(--navy);
+    }
+
+    .journal {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .publication-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .publication-link {
+      display: inline-block;
+      background: white;
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+    }
+
+    .publication-link:hover {
+      background: var(--light-blue);
+      border-color: #a9c5e8;
+      text-decoration: none;
+    }
+
+    .accepted-label {
+      display: inline-block;
+      background: #eaf3ed;
+      color: #28633d;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 5px;
+      padding: 4px 10px;
+      margin-bottom: 10px;
+    }
+
+    .publication-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    /* ========================================
+       HONORS AND AWARDS
+    ======================================== */
+
+    .award {
+      display: grid;
+      grid-template-columns: 65px minmax(0, 1fr);
+      gap: 15px;
+      padding: 16px 0;
+      border-bottom: 1px solid #edf0f5;
+    }
+
+    .award:first-of-type {
+      padding-top: 0;
+    }
+
+    .award:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .award-year {
+      font-size: 14px;
+      font-weight: 650;
+      color: var(--navy);
+    }
+
+    .award-name {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .award-institution {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* ========================================
+       TECHNICAL SKILLS
+    ======================================== */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .skill-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 20px;
+    }
+
+    .skill-card h3 {
+      font-size: 15px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .skill-card ul {
+      padding-left: 17px;
+      margin: 0;
+      font-size: 13px;
+      color: #435268;
+    }
+
+    .skill-card li {
+      margin-bottom: 5px;
+    }
+
+    /* ========================================
+       FOOTER
+    ======================================== */
+
+    footer {
+      background: white;
+      border-top: 1px solid var(--border);
+      padding: 30px 25px;
+    }
+
+    .footer-inner {
+      max-width: 1150px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    footer p {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+
+    /* ========================================
+       RESPONSIVE DESIGN
+    ======================================== */
+
+    @media (max-width: 1200px) {
+
+      .nav-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 10px 18px;
+      }
+
+      html {
+        scroll-padding-top: 145px;
+      }
+
+      .sidebar {
+        top: 145px;
+      }
+
+    }
+
+    @media (max-width: 900px) {
+
+      .nav-container {
+        justify-content: space-between;
+        padding: 15px 20px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 0;
+        gap: 4px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 8px 10px;
+      }
+
+      html {
+        scroll-padding-top: 85px;
+      }
+
+      .hero {
+        padding: 45px 25px;
+      }
+
+      .hero-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .page-layout {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+        gap: 5px;
+        margin-top: 20px;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .section-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+
+      .sidebar-update {
+        display: none;
+      }
+
+      .cv-section {
+        padding: 23px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+    }
+
+    @media (max-width: 550px) {
+
+      .brand {
+        font-size: 16px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero-position {
+        font-size: 18px;
+      }
+
+      .hero-actions {
+        width: 100%;
+      }
+
+      .hero-actions .button {
+        flex: 1;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cv-section {
+        padding: 20px;
+      }
+
+      .timeline {
+        padding-left: 19px;
+      }
+
+      .entry::before {
+        left: -27px;
+      }
+
+      .award {
+        grid-template-columns: 45px minmax(0, 1fr);
+      }
+
+      .section-title {
+        font-size: 21px;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        transition: none !important;
+      }
+
+    }
+
+    /* ========================================
+       PRINT STYLES
+    ======================================== */
+
+    @page {
+      margin: 0.65in;
+    }
+
+    @media print {
+
+      body {
+        background: white;
+        font-size: 11pt;
+        color: black;
+      }
+
+      .navbar,
+      .sidebar,
+      .hero-actions,
+      .publication-links,
+      .publication-link,
+      footer {
+        display: none !important;
+      }
+
+      .hero {
+        background: white;
+        color: black;
+        padding: 0 0 20px;
+      }
+
+      .hero h1 {
+        font-size: 25pt;
+      }
+
+      .hero-position,
+      .hero-affiliation,
+      .hero-location,
+      .eyebrow {
+        color: #444;
+      }
+
+      .page-layout {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+
+      .cv-section {
+        border: none;
+        padding: 0;
+        margin-bottom: 25px;
+        box-shadow: none;
+      }
+
+      .entry,
+      .publication,
+      .award,
+      .skill-card {
+        break-inside: avoid;
+      }
+
+      .section-title {
+        break-after: avoid;
+      }
+
+      .timeline {
+        border-left: none;
+        padding-left: 0;
+        margin-left: 0;
+      }
+
+      .entry::before {
+        display: none;
+      }
+
+      .date,
+      .tag,
+      .accepted-label {
+        background: transparent;
+        color: #444;
+      }
+
+      .skill-card {
+        background: white;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body id="top">
+
+  <!-- ======================================
+       MAIN NAVIGATION
+  ======================================= -->
+
+  <header class="navbar">
+
+    <nav class="nav-container" aria-label="Main navigation">
+
+      <a class="brand" href="index.html">
+        Fernando Aguilar Ortega
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        &#9776;
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+
+        <li><a href="research.html">Research</a></li>
+
+        <li><a href="publications.html">Publications</a></li>
+
+        <li>
+          <a class="active"
+             href="cv.html"
+             aria-current="page">CV</a>
+        </li>
+
+        <li><a href="teaching.html">Teaching</a></li>
+
+        <li><a href="mentoring.html">Mentoring</a></li>
+
+        <li><a href="diversity.html">Diversity</a></li>
+
+        <li><a href="resources.html">Resources</a></li>
+
+        <li><a href="contact.html">Contact</a></li>
 
       </ul>
 
-        <h2>Research</h2>
-<ul style="list-style-type: none;">
+    </nav>
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">University of Minnesota Department of Neuroscience, Minneapolis, MN</span><br>
-        <span style="font-family: 'Arial', Courier, monospace;">Researcher at Heilbronner Lab: June 2022 - Present</span><br>
-        Skillfully employ cutting-edge MR diffusion tractography techniques to elucidate the complex connectivity patterns of the posteromedial cortex (PMC).<br>
-        Investigate the intricate cortico-striatal connectivity of the PMC in macaques, providing cross-species insights into this essential brain region.<br>
-        Delve into the burgeoning role of the PMC as a critical hub within the default mode network (DMN), contributing to the advancement of functional connectivity research.<br>
-        Contributed to bridging the knowledge gap between in vivo imaging and ex vivo tract-tracing methodologies, thereby enhancing our understanding of the human brain's mesoscale anatomical structure.</li>
-    <br>
+  </header>
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">St. Olaf College Department of Biology and Neuroscience Program, Northfield, MN</span><br>
-        <span style="font-family: 'Arial', Courier, monospace;">Undergraduate Researcher at Lee Lab: May 2021 - May 2022</span><br>
-        Investigated the behavioral changes in Ormia ochracea when introduced to alcohol in their food source, providing insights into the impact of substances on auditory and navigational behaviors.<br>
-        Utilized DeepLabCut technology for precise animal pose estimation, providing accurate tracking and analysis of fly and cricket behaviors.<br>
-        Employed diverse research methodologies, including psychophysical experiments, field playback experiments, neural recordings, and biophysical measurements of the fly and cricket auditory periphery.</li>
-    <br>
+  <!-- ======================================
+       PROFESSIONAL HEADER
+  ======================================= -->
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">St. Olaf College Department of Psychology, Northfield, MN</span><br>
-        <span style="font-family: 'Arial', Courier, monospace;">Undergraduate Researcher at Petok Lab: Sept 2021 - Dec 2021</span><br>
-        Conducted an in-depth examination of the influence of fMRI and structural MRI presentations on the perceived validity of scientific articles, enhancing understanding of how neuroimaging data presentation affects public perception.<br>
-        Engaged in all aspects of a comprehensive semester-long research project, from initial literature review, study design and crafting of the IRB proposal, through to hands-on data collection and sophisticated data analysis using SPSS.<br>
-        Recruited and facilitated data collection from 31 participants, ensuring the robustness and reliability of the research findings.</li>
-    <br>
+  <section class="hero">
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">University of Minnesota Department of Plant Pathology, Northfield, MN</span><br>
-        <span style="font-family: 'Arial', Courier, monospace;">Summer Undergraduate Student Researcher at Dill-Macky Lab: June 2019 - September 2019</span><br>
-        Conducted research on plant pathogens, honing laboratory techniques such as DNA extraction and loop-mediated isothermal amplification (LAMP) assays, foundational experiences that can be applied to neuroscientific studies.<br>
-        Acquired expertise in the use of sophisticated analytical methodologies, specifically Duveiller's (Duveiller, 1992) method, for the assessment and quantification of disease severity, equipping me with analytical skills readily applicable to the interpretation and evaluation of neuroimaging data.<br>
-        Synthesized and applied research findings to formulate effective disease management strategies, aiding in the reduction of pathogen impact on cereal crop yield and quality. Furthermore, these findings were disseminated and published for practical use by farmers, exemplifying the real-world implications and utility of rigorous scientific research.</li>
+    <div class="hero-inner">
 
-</ul>
+      <div>
 
-        <h2>Publications</h2>
-<ul style="list-style-type: none;">
+        <p class="eyebrow">Curriculum Vitae</p>
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">Ortega, F. A., Aarrestad, I., Dickinson, S., Lee, N.</span><br>
-        <span style="font-family: 'Courier New', Courier, monospace;">“Quantifying Behavioral Preference for Ethanol of The Parasitoid Fly Ormia ochracea (Diptera: Tachinidae).” Forthcoming 2024</span></li>
-    <br>
+        <h1>Fernando Aguilar Ortega</h1>
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">Monko, M.E., Hart, D., Ortega, F.A., Heilbronner, S.R.</span><br>
-        <span style="font-family: 'Courier New', Courier, monospace;">“The Posteromedial Cortex across Species.” Forthcoming 2024-5</span></li>
-    <br>
+        <p class="hero-position">
+          Neuroscience Ph.D. Candidate
+        </p>
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">Wikle, A., Lee, N., Gallagher, J., Broder, D., Abdulkarim, I., Carlson, M.,Ortega, F. A., Tinghitella, R.</span><br>
-        <span style="font-family: 'Courier New', Courier, monospace;">“Behavioral and Neurophysiological Responses of a Parasitoid to Novel Host Signals.” Forthcoming 2023</span></li>
-    <br>
+        <p class="hero-affiliation">
 
-    <li><span style="font-family: 'Arial Black', Gadget, sans-serif;">Draxler, B., Melby, A., Thao, J., Hart, K., and Ortega, F. A.</span><br>
-        <span style="font-family: 'Courier New', Courier, monospace;">“Emerging Writers, Emerging Activists: A Public Humanities Approach to the First Year Seminar” in Literacy Practices in Public Spaces: Opportunities and Challenges of Community-Engaged Research in Literacy Education. Forthcoming 2023.</span></li>
+          <a href="https://www.bcm.edu/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Baylor College of Medicine
+          </a>
 
-</ul>
+          &nbsp;|&nbsp; Heilbronner Laboratory
 
-    <!-- FOOTER -->
-    <div class="topborder"></div>
+        </p>
 
-    <footer class="container">
-      <p class="float-right"><a href="#"><small>Back to top</small></a></p>
-      <p><small>Website created in collaboration with <a href="https://www.linkedin.com/in/andrewduynguyen/">Andrew D. Nguyen</a></small></p>
-    </footer>
+        <p class="hero-location">
+          Houston, Texas, United States
+        </p>
 
-  </body>
+      </div>
+
+      <div class="hero-actions">
+
+        <a class="button button-primary"
+           href="./resources/cv-pdf.pdf"
+           download="Fernando_Aguilar_Ortega_CV.pdf">
+
+          &#8595; Download CV (PDF)
+
+        </a>
+
+        <a class="button button-secondary"
+           href="https://orcid.org/0009-0004-8784-3920"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          ORCID Profile &#8599;
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ======================================
+       PAGE CONTENT
+  ======================================= -->
+
+  <div class="page-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+      <div class="sidebar-card">
+
+        <h2 class="sidebar-title">On this page</h2>
+
+        <nav aria-label="CV sections">
+
+          <ul class="section-links">
+
+            <li>
+              <a href="#profile">Research Profile</a>
+            </li>
+
+            <li>
+              <a href="#education">Education</a>
+            </li>
+
+            <li>
+              <a href="#research">Research Experience</a>
+            </li>
+
+            <li>
+              <a href="#publications">Publications</a>
+            </li>
+
+            <li>
+              <a href="#honors">Honors &amp; Awards</a>
+            </li>
+
+            <li>
+              <a href="#training">Professional Training</a>
+            </li>
+
+            <li>
+              <a href="#skills">Technical Skills</a>
+            </li>
+
+          </ul>
+
+        </nav>
+
+      </div>
+
+      <div class="sidebar-card sidebar-update">
+
+        <h2 class="sidebar-title">Curriculum Vitae</h2>
+
+        <p class="sidebar-note">
+          Last updated<br>
+          December 2026
+        </p>
+
+        <br>
+
+        <button class="publication-link"
+                onclick="window.print()">
+          Print this CV
+        </button>
+
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+      <!-- ==================================
+           RESEARCH PROFILE
+      =================================== -->
+
+      <section class="cv-section" id="profile">
+
+        <h2 class="section-title">Research Profile</h2>
+
+        <p class="profile-text">
+
+          I am a Neuroscience Ph.D. candidate at Baylor
+          College of Medicine working under the mentorship
+          of Dr. Sarah R. Heilbronner. My research focuses on
+          understanding how the structural organization of
+          brain circuits supports large-scale network
+          interactions and how these circuits may be altered
+          in psychosis.
+
+        </p>
+
+        <p class="profile-text">
+
+          My work centers on the posteromedial cortex (PMC),
+          particularly the posterior cingulate cortex (PCC),
+          and its connections with brain networks involved in
+          perception, thought, and cognition. I integrate
+          nonhuman primate anatomical tract-tracing,
+          diffusion magnetic resonance imaging (dMRI),
+          and computational approaches to investigate the
+          structural foundations of brain connectivity.
+
+        </p>
+
+        <p class="profile-text">
+
+          My broader research interests involve understanding
+          how anatomical connectivity supports functional
+          brain networks and applying this knowledge to the
+          study of network alterations in early psychosis.
+
+        </p>
+
+        <div class="tag-list">
+
+          <span class="tag">Neuroanatomy</span>
+
+          <span class="tag">Brain Connectivity</span>
+
+          <span class="tag">Diffusion MRI</span>
+
+          <span class="tag">Anatomical Tract-Tracing</span>
+
+          <span class="tag">Posteromedial Cortex</span>
+
+          <span class="tag">Posterior Cingulate Cortex</span>
+
+          <span class="tag">Default Mode Network</span>
+
+          <span class="tag">Psychosis</span>
+
+          <span class="tag">Computational Neuroscience</span>
+
+        </div>
+
+      </section>
+
+      <!-- ==================================
+           EDUCATION
+      =================================== -->
+
+      <section class="cv-section" id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="timeline">
+
+          <!-- BAYLOR COLLEGE OF MEDICINE -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                Baylor College of Medicine
+              </h3>
+
+              <span class="date">
+                Aug 2024 &ndash; Present
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+              Ph.D. Candidate in Neuroscience
+            </p>
+
+            <p class="entry-location">
+              Houston, Texas
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Doctoral research in the Heilbronner Laboratory.
+              </li>
+
+              <li>
+                Dissertation advisor: Dr. Sarah R. Heilbronner.
+              </li>
+
+              <li>
+                Research emphasis on neuroanatomy,
+                structural brain connectivity, and psychosis.
+              </li>
+
+              <li>
+                NIH T32 Initiative for Maximizing Student
+                Development (IMSD).
+              </li>
+
+            </ul>
+
+          </article>
+
+          <!-- UNIVERSITY OF MINNESOTA -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                University of Minnesota
+              </h3>
+
+              <span class="date">
+                Jul 2022 &ndash; Jul 2024
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+
+              Minnesota Inclusive Neuroscience Development
+              Scholars (MINDS) Program
+
+            </p>
+
+            <p class="entry-location">
+              Minneapolis, Minnesota
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                NIH-supported, two-year postbaccalaureate
+                research training program in neuroscience.
+              </li>
+
+              <li>
+                Investigated the structural connectivity
+                of the posteromedial cortex using nonhuman
+                primate tract-tracing and diffusion MRI.
+              </li>
+
+              <li>
+                Participated in individualized research
+                mentorship, scientific communication,
+                and professional development.
+              </li>
+
+            </ul>
+
+          </article>
+
+          <!-- ST. OLAF COLLEGE -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                St. Olaf College
+              </h3>
+
+              <span class="date">
+                Sep 2018 &ndash; May 2022
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+              Bachelor of Arts in Biology and Psychology
+            </p>
+
+            <p class="entry-location">
+              Northfield, Minnesota
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Concentration in Neuroscience.
+              </li>
+
+              <li>
+                TRIO McNair Scholar.
+              </li>
+
+              <li>
+                Nu Rho Psi National Honor Society
+                in Neuroscience.
+              </li>
+
+            </ul>
+
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- ==================================
+           RESEARCH EXPERIENCE
+      =================================== -->
+
+      <section class="cv-section" id="research">
+
+        <h2 class="section-title">
+          Research Experience
+        </h2>
+
+        <div class="timeline">
+
+          <!-- BAYLOR GRADUATE RESEARCH -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                Heilbronner Laboratory
+              </h3>
+
+              <span class="date">
+                Aug 2024 &ndash; Present
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+              Doctoral Researcher
+            </p>
+
+            <p class="entry-location">
+              Baylor College of Medicine &middot; Houston, TX
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Investigate the structural organization of
+                posteromedial cortical circuits and their
+                relationships with large-scale functional
+                brain networks.
+              </li>
+
+              <li>
+                Characterize posterior cingulate cortex
+                white matter pathways using nonhuman primate
+                anatomical tract-tracing data.
+              </li>
+
+              <li>
+                Compare volumetric and connectionist
+                definitions of white matter tracts to
+                understand how anatomical definitions
+                influence interpretations of connectivity.
+              </li>
+
+              <li>
+                Integrate anatomical and neuroimaging
+                approaches to improve the interpretation
+                of diffusion MRI tractography.
+              </li>
+
+              <li>
+                Led the analysis, interpretation, and
+                manuscript preparation for a first-author
+                study of posterior cingulate cortex fiber
+                pathways accepted in
+                <em>Cerebral Cortex</em>.
+              </li>
+
+              <li>
+                Pursue research questions concerning
+                posteromedial cortical connectivity
+                and network alterations in early psychosis.
+              </li>
+
+            </ul>
+
+          </article>
+
+          <!-- UNIVERSITY OF MINNESOTA -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                Heilbronner Laboratory
+              </h3>
+
+              <span class="date">
+                2022 &ndash; 2024
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+              Postbaccalaureate Research Scholar
+            </p>
+
+            <p class="entry-location">
+
+              University of Minnesota
+              &middot; Department of Neuroscience
+              &middot; Minneapolis, MN
+
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Investigated the structural connectivity
+                of the posteromedial cortex in nonhuman
+                primates.
+              </li>
+
+              <li>
+                Applied diffusion MRI tractography and
+                anatomical tract-tracing methods to
+                characterize white matter pathways.
+              </li>
+
+              <li>
+                Examined the posteromedial cortex as a
+                central component of the default mode network.
+              </li>
+
+              <li>
+                Contributed anatomical tract-tracing
+                analyses and scientific figures to a
+                collaborative study comparing functional
+                and anatomical cortico-striatal connectivity
+                in macaques.
+              </li>
+
+              <li>
+                Presented research at the Society for
+                Neuroscience annual meeting.
+              </li>
+
+            </ul>
+
+          </article>
+
+          <!-- LEE LABORATORY -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                Lee Laboratory
+              </h3>
+
+              <span class="date">
+                May 2021 &ndash; May 2022
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+              Undergraduate Researcher
+            </p>
+
+            <p class="entry-location">
+
+              St. Olaf College
+              &middot; Department of Biology
+              &middot; Northfield, MN
+
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Investigated behavioral preference for
+                ethanol in the parasitoid fly
+                <em>Ormia ochracea</em>.
+              </li>
+
+              <li>
+                Applied DeepLabCut for markerless
+                animal pose estimation and quantitative
+                behavioral analysis.
+              </li>
+
+              <li>
+                Examined auditory and navigational
+                behavior in flies and crickets.
+              </li>
+
+              <li>
+                Participated in psychophysical experiments,
+                field playback experiments, neural recordings,
+                and auditory biophysical measurements.
+              </li>
+
+            </ul>
+
+          </article>
+
+          <!-- PETOK LABORATORY -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                Petok Laboratory
+              </h3>
+
+              <span class="date">
+                Sep 2021 &ndash; Dec 2021
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+              Undergraduate Researcher
+            </p>
+
+            <p class="entry-location">
+
+              St. Olaf College
+              &middot; Department of Psychology
+              &middot; Northfield, MN
+
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Investigated how functional and structural
+                MRI figures influence perceptions of the
+                validity of scientific research.
+              </li>
+
+              <li>
+                Participated in literature review,
+                experimental design, and preparation
+                of an Institutional Review Board proposal.
+              </li>
+
+              <li>
+                Recruited participants and conducted
+                behavioral data collection involving
+                31 participants.
+              </li>
+
+              <li>
+                Performed quantitative data analysis
+                using SPSS.
+              </li>
+
+            </ul>
+
+          </article>
+
+          <!-- DILL-MACKY LABORATORY -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                Dill-Macky Laboratory
+              </h3>
+
+              <span class="date">
+                Jun 2019 &ndash; Sep 2019
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+              Summer Undergraduate Researcher
+            </p>
+
+            <p class="entry-location">
+
+              University of Minnesota
+              &middot; Department of Plant Pathology
+
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Investigated plant pathogens and disease
+                severity in cereal crops.
+              </li>
+
+              <li>
+                Applied molecular biology techniques,
+                including DNA extraction and loop-mediated
+                isothermal amplification (LAMP) assays.
+              </li>
+
+              <li>
+                Conducted quantitative disease severity
+                assessments.
+              </li>
+
+              <li>
+                Contributed to agricultural disease
+                management research and the communication
+                of research findings.
+              </li>
+
+            </ul>
+
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- ==================================
+           PUBLICATIONS
+      =================================== -->
+
+      <section class="cv-section" id="publications">
+
+        <h2 class="section-title">
+          Peer-Reviewed Publications
+        </h2>
+
+        <!-- 2027: CEREBRAL CORTEX -->
+
+        <article class="publication">
+
+          <p class="publication-year">2027</p>
+
+          <span class="accepted-label">
+            Accepted for Publication
+          </span>
+
+          <h3 class="publication-title">
+
+            Fiber pathways of the posterior cingulate cortex
+
+          </h3>
+
+          <p class="publication-authors">
+
+            <strong>Ortega, F. A.</strong>,
+            Hayday, E., &amp; Heilbronner, S. R. (2027).
+
+          </p>
+
+          <p class="journal">
+
+            <em>Cerebral Cortex.</em>
+
+            Accepted for publication November 17, 2026.
+
+          </p>
+
+          <p class="publication-note">
+            First-author research article.
+          </p>
+
+          <!--
+            Add the DOI, volume, issue, article number,
+            and full-text link once officially published.
+          -->
+
+        </article>
+
+        <!-- 2026: TRANSLATIONAL PSYCHIATRY -->
+
+        <article class="publication">
+
+          <p class="publication-year">2026</p>
+
+          <h3 class="publication-title">
+
+            Functional vs anatomical cortico-striatal
+            connectivity in the macaque brain
+
+          </h3>
+
+          <p class="publication-authors">
+
+            Tang, W., Monko, M. E., Liu, Z.,
+            Manea, A. M. G.,
+            <strong>Ortega, F. A.</strong>,
+            Hart, D., Zhou, J., Zimmermann, J.,
+            &amp; Heilbronner, S. R. (2026).
+
+          </p>
+
+          <p class="journal">
+
+            <em>Translational Psychiatry, 16</em>, 13.
+
+          </p>
+
+          <p class="publication-note">
+            Published online December 5, 2025.
+          </p>
+
+          <div class="publication-links"
+               style="margin-top: 12px;">
+
+            <a class="publication-link"
+               href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12789510/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              Open Access &#8599;
+
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- 2025: PLOS COMPUTATIONAL BIOLOGY -->
+
+        <article class="publication">
+
+          <p class="publication-year">2025</p>
+
+          <h3 class="publication-title">
+
+            Ten simple rules for thriving in a
+            post-baccalaureate research program
+
+          </h3>
+
+          <p class="publication-authors">
+
+            DiMaggio-Potter, M. E., Velosa, A.,
+            Brent IV, J. C., Del Rio, O., Abebaw, E. F.,
+            <strong>Aguilar-Ortega, F.</strong>,
+            Rogers, D., Rothwell, P. E.,
+            &amp; Dukes, A. J. (2025).
+
+          </p>
+
+          <p class="journal">
+
+            <em>PLOS Computational Biology, 21</em>(7),
+            e1013174.
+
+          </p>
+
+          <div class="publication-links">
+
+            <a class="publication-link"
+               href="https://doi.org/10.1371/journal.pcbi.1013174"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              Journal Article &#8599;
+
+            </a>
+
+            <a class="publication-link"
+               href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12221081/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              Open Access &#8599;
+
+            </a>
+
+          </div>
+
+        </article>
+
+        <a class="publication-link"
+           href="publications.html">
+
+          View Publications Page &#8594;
+
+        </a>
+
+      </section>
+
+      <!-- ==================================
+           HONORS AND AWARDS
+      =================================== -->
+
+      <section class="cv-section" id="honors">
+
+        <h2 class="section-title">
+          Honors &amp; Awards
+        </h2>
+
+        <!-- 2024 IMSD -->
+
+        <div class="award">
+
+          <div class="award-year">2024</div>
+
+          <div>
+
+            <p class="award-name">
+
+              NIH T32 Initiative for Maximizing
+              Student Development (IMSD)
+
+            </p>
+
+            <p class="award-institution">
+              Baylor College of Medicine
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- 2023 ABRCMS -->
+
+        <div class="award">
+
+          <div class="award-year">2023</div>
+
+          <div>
+
+            <p class="award-name">
+              Full Travel Award
+            </p>
+
+            <p class="award-institution">
+
+              Annual Biomedical Research Conference
+              for Minoritized Scientists (ABRCMS)
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- 2023 POSTER AWARD -->
+
+        <div class="award">
+
+          <div class="award-year">2023</div>
+
+          <div>
+
+            <p class="award-name">
+              Research Poster Award
+            </p>
+
+            <p class="award-institution">
+
+              University of Minnesota Neuroscience
+              Post-Baccalaureate Symposium
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- 2022 NU RHO PSI -->
+
+        <div class="award">
+
+          <div class="award-year">2022</div>
+
+          <div>
+
+            <p class="award-name">
+
+              Nu Rho Psi National Honor Society
+              in Neuroscience
+
+            </p>
+
+            <p class="award-institution">
+              St. Olaf College
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- 2022 ADAM S. THOMAS AWARD -->
+
+        <div class="award">
+
+          <div class="award-year">2022</div>
+
+          <div>
+
+            <p class="award-name">
+              Adam S. Thomas Award
+            </p>
+
+            <p class="award-institution">
+              St. Olaf College
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- 2022 MCNAIR -->
+
+        <div class="award">
+
+          <div class="award-year">2022</div>
+
+          <div>
+
+            <p class="award-name">
+              TRIO McNair Scholar
+            </p>
+
+            <p class="award-institution">
+              St. Olaf College
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ==================================
+           PROFESSIONAL TRAINING
+      =================================== -->
+
+      <section class="cv-section" id="training">
+
+        <h2 class="section-title">
+          Professional Training
+        </h2>
+
+        <div class="timeline">
+
+          <!-- NEUROHACKADEMY -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                Neurohackademy
+              </h3>
+
+              <span class="date">
+                August 2023
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+              Neuroimaging and Data Science
+            </p>
+
+            <p class="entry-location">
+
+              University of Washington eScience Institute
+              &middot; Seattle, WA
+
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                NIH-supported intensive summer training
+                program in neuroimaging and data science.
+              </li>
+
+              <li>
+                Developed computational skills for
+                reproducible and collaborative
+                neuroscience research.
+              </li>
+
+              <li>
+                Participated in hands-on workshops
+                involving human neuroimaging data
+                analysis and scientific computing.
+              </li>
+
+              <li>
+                Contributed to the development of
+                PyWright, a Python-based tool for
+                exploring structural and functional
+                brain connectivity.
+              </li>
+
+            </ul>
+
+            <div style="margin-top: 15px;">
+
+              <a class="publication-link"
+                 href="https://neurohackademy.org/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                Program Website &#8599;
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- DIPY -->
+
+          <article class="entry">
+
+            <div class="entry-header">
+
+              <h3 class="entry-title">
+                DIPY Workshop
+              </h3>
+
+              <span class="date">
+                April 2023
+              </span>
+
+            </div>
+
+            <p class="entry-role">
+              Diffusion Imaging in Python
+            </p>
+
+            <p class="entry-location">
+              Online Professional Workshop
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Training in diffusion MRI theory,
+                preprocessing, and computational analysis.
+              </li>
+
+              <li>
+                Practical experience with diffusion
+                modeling and white matter fiber tractography.
+              </li>
+
+              <li>
+                Applied Python-based neuroimaging tools
+                to structural connectivity research.
+              </li>
+
+            </ul>
+
+            <div style="margin-top: 15px;">
+
+              <a class="publication-link"
+                 href="https://dipy.org/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                Program Website &#8599;
+
+              </a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- ==================================
+           TECHNICAL SKILLS
+      =================================== -->
+
+      <section class="cv-section" id="skills">
+
+        <h2 class="section-title">
+          Technical Skills
+        </h2>
+
+        <div class="skills-grid">
+
+          <!-- NEUROIMAGING -->
+
+          <div class="skill-card">
+
+            <h3>Neuroimaging</h3>
+
+            <ul>
+
+              <li>Diffusion MRI (dMRI)</li>
+
+              <li>White matter tractography</li>
+
+              <li>Structural connectivity analysis</li>
+
+              <li>Functional connectivity analysis</li>
+
+              <li>Neuroimaging data preprocessing</li>
+
+            </ul>
+
+          </div>
+
+          <!-- NEUROANATOMY -->
+
+          <div class="skill-card">
+
+            <h3>Neuroanatomy</h3>
+
+            <ul>
+
+              <li>
+                Nonhuman primate tract-tracing analysis
+              </li>
+
+              <li>
+                White matter pathway characterization
+              </li>
+
+              <li>Volumetric tract analysis</li>
+
+              <li>Connectionist tract analysis</li>
+
+              <li>Cortical and subcortical connectivity</li>
+
+            </ul>
+
+          </div>
+
+          <!-- COMPUTATIONAL METHODS -->
+
+          <div class="skill-card">
+
+            <h3>Computational Methods</h3>
+
+            <ul>
+
+              <li>Python</li>
+
+              <li>Diffusion Imaging in Python (DIPY)</li>
+
+              <li>DeepLabCut</li>
+
+              <li>SPSS</li>
+
+              <li>Quantitative data analysis</li>
+
+              <li>Scientific data visualization</li>
+
+              <li>Reproducible research workflows</li>
+
+            </ul>
+
+          </div>
+
+          <!-- EXPERIMENTAL METHODS -->
+
+          <div class="skill-card">
+
+            <h3>Experimental Methods</h3>
+
+            <ul>
+
+              <li>Experimental design</li>
+
+              <li>Behavioral data collection</li>
+
+              <li>Animal pose estimation</li>
+
+              <li>Psychophysical experiments</li>
+
+              <li>Neural recordings</li>
+
+              <li>DNA extraction and LAMP assays</li>
+
+            </ul>
+
+          </div>
+
+          <!-- SCIENTIFIC COMMUNICATION -->
+
+          <div class="skill-card">
+
+            <h3>Scientific Communication</h3>
+
+            <ul>
+
+              <li>Scientific manuscript preparation</li>
+
+              <li>Scientific figure preparation</li>
+
+              <li>Research poster presentations</li>
+
+              <li>Literature review</li>
+
+              <li>Collaborative research</li>
+
+            </ul>
+
+          </div>
+
+          <!-- RESEARCH INTERESTS -->
+
+          <div class="skill-card">
+
+            <h3>Research Specialization</h3>
+
+            <ul>
+
+              <li>Posteromedial cortex</li>
+
+              <li>Posterior cingulate cortex</li>
+
+              <li>Default mode network</li>
+
+              <li>Cortico-striatal connectivity</li>
+
+              <li>White matter anatomy</li>
+
+              <li>Brain network alterations in psychosis</li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- ======================================
+       FOOTER
+  ======================================= -->
+
+  <footer>
+
+    <div class="footer-inner">
+
+      <div>
+
+        <p>
+
+          &copy; <span id="currentYear">2026</span>
+          Fernando Aguilar Ortega
+
+        </p>
+
+        <p>
+
+          Neuroscience Ph.D. Candidate &middot;
+
+          <a href="https://www.bcm.edu/"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            Baylor College of Medicine
+
+          </a>
+
+        </p>
+
+        <p>
+
+          <a href="https://orcid.org/0009-0004-8784-3920"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            ORCID: 0009-0004-8784-3920
+
+          </a>
+
+          &middot;
+
+          <a href="contact.html">Contact</a>
+
+        </p>
+
+        <p>
+
+          Website originally created in collaboration with
+
+          <a href="https://www.linkedin.com/in/andrewduynguyen/"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            Andrew D. Nguyen
+
+          </a>.
+
+        </p>
+
+      </div>
+
+      <a class="publication-link" href="#top">
+
+        Back to top &#8593;
+
+      </a>
+
+    </div>
+
+  </footer>
+
+  <!-- ======================================
+       JAVASCRIPT
+  ======================================= -->
+
+  <script>
+
+    // Automatically update the copyright year.
+
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
 
 
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js" integrity="sha384-vFJXuSJphROIrBnz7yo7oB41mKfc8JzQZiCq4NCceLEaO4IHwicKwpJf9c9IpFgh" crossorigin="anonymous"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.min.js" integrity="sha384-alpBpkh1PFOepccYVYDB4do5UnbKysX5WZXm3XxPqe5iKTfUKjNkCk9SaVuEZflJ" crossorigin="anonymous"></script>
+    // Responsive mobile navigation.
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+
+      const isOpen = navLinks.classList.toggle("open");
+
+      menuToggle.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+      );
+
+    });
+
+
+    // Close mobile navigation after selecting a page.
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+
+      link.addEventListener("click", function () {
+
+        navLinks.classList.remove("open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+      });
+
+    });
+
+
+    // Close mobile navigation with the Escape key.
+
+    document.addEventListener("keydown", function (event) {
+
+      if (event.key === "Escape" &&
+          navLinks.classList.contains("open")) {
+
+        navLinks.classList.remove("open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.focus();
+
+      }
+
+    });
+
+
+    // Highlight the current CV section in the sidebar.
+
+    const sections = document.querySelectorAll(".cv-section");
+    const sidebarLinks = document.querySelectorAll(".section-links a");
+
+    function highlightCurrentSection() {
+
+      let currentSection = sections[0].id;
+
+      const navbarHeight =
+        document.querySelector(".navbar").offsetHeight;
+
+      sections.forEach(function (section) {
+
+        if (section.getBoundingClientRect().top
+            <= navbarHeight + 100) {
+
+          currentSection = section.id;
+
+        }
+
+      });
+
+      sidebarLinks.forEach(function (link) {
+
+        const isCurrent =
+          link.getAttribute("href") === "#" + currentSection;
+
+        link.classList.toggle("current", isCurrent);
+
+        if (isCurrent) {
+
+          link.setAttribute("aria-current", "location");
+
+        } else {
+
+          link.removeAttribute("aria-current");
+
+        }
+
+      });
+
+    }
+
+    window.addEventListener(
+      "scroll",
+      highlightCurrentSection,
+      { passive: true }
+    );
+
+    window.addEventListener(
+      "resize",
+      highlightCurrentSection
+    );
+
+    highlightCurrentSection();
+
+  </script>
+
+</body>
 
 </html>
