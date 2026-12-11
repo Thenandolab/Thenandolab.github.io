@@ -1,174 +1,1507 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <link rel="icon" href="/resources/icon.png">
 
-    <title>Fernando Aguilar Ortega </title>
+<head>
 
-    <!-- Bootstrap core CSS -->
-    <link rel="stylesheet" href="/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+  <meta charset="utf-8">
 
-    <!-- Custom styles for this template -->
-    <link href="/css/custom.css" rel="stylesheet">
-    <link href="/css/carousel.css" rel="stylesheet">
-  </head>
-  <body>
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-    <header>
-      <nav class="navbar navbar-expand-md navbar-dark fixed-top" style="background-color:#0c3d85">
-        <a class="navbar-brand brand" href="index.html"><h4>Fernando Aguilar Ortega </h4></a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse nav-image" id="navbarCollapse">
-          <ul class="navbar-nav mr-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="research.html">Research </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="publications.html">Publications </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="cv.html">CV </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="teaching.html">Teaching </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="mentoring.html">Mentoring </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="diversity.html">Diversity </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="resources.html">Resources </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact </a>
-            </li>
-          </ul>
-          <a href =""><img class="form-inline mt-2 mt-md-0" src= ></img></a>
-        </div>
-      </nav>
-    </header>
+  <meta name="description"
+        content="Fernando Aguilar Ortega, Neuroscience Ph.D. Candidate at Baylor College of Medicine. Research in neuroanatomy, brain connectivity, diffusion MRI, and psychosis.">
 
-    <main role="main">
+  <meta name="author" content="Fernando Aguilar Ortega">
 
-      <div id="myCarousel" class="carousel slide" data-ride="carousel">
-        <ol class="carousel-indicators">
-          <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
-          <li data-target="#myCarousel" data-slide-to="1"></li>
-          <li data-target="#myCarousel" data-slide-to="2"></li>
-        </ol>
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <img class="first-slide" src="/resources/slide1.png" alt="First slide">
-            <div class="container">
-              <a style="text-decoration:none; color:rgb(255, 255, 255);" href="research.html">
-              <div class="carousel-caption text-left">
-                <h1 class="carousel-heading"></h1>
-                <p></p>
-              </div>
-            </a>
-            </div>
-          </div>
-          <div class="carousel-item">
-            <img class="second-slide" src="/resources/DLC.png" alt="Second slide">
-            <div class="container">
-              <a style="text-decoration:none; color:white" href="teaching.html">
-              <div class="carousel-caption text-left">
-                <h1 class="carousel-heading"></h1>
-                <p></p>
-              </div>
-            </a>
-            </div>
-          </div>
-          <div class="carousel-item">
-            <img class="third-slide" src="/resources/Minds.png" alt="Third slide">
-            <div class="container">
-              <a style="text-decoration:none; color:white" href="diversity.html">
-              <div class="carousel-caption text-left">
-                <h1 class="carousel-heading"></h1>
-                <p></p>
-              </div>
-            </a>
-            </div>
-          </div>
-        </div>
-        <a class="carousel-control-prev" href="#myCarousel" role="button" data-slide="prev">
-          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          <span class="sr-only">Previous</span>
-        </a>
-        <a class="carousel-control-next" href="#myCarousel" role="button" data-slide="next">
-          <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          <span class="sr-only">Next</span>
-        </a>
-        <hr>
+  <title>Fernando Aguilar Ortega | Neuroscience Research</title>
+
+  <link rel="icon" href="/resources/icon.png">
+
+  <!-- EXISTING CSS FILES -->
+  <!-- Retained to preserve original image and carousel sizing. -->
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/custom.css">
+  <link rel="stylesheet" href="/css/carousel.css">
+
+  <style>
+
+    /* ========================================
+       COLOR PALETTE
+    ======================================== */
+
+    :root {
+      --navy: #0c3d85;
+      --dark-navy: #082650;
+      --blue: #2563a6;
+      --light-blue: #edf4fb;
+      --background: #f5f7fa;
+      --white: #ffffff;
+      --text: #243247;
+      --muted: #64748b;
+      --border: #dce3ec;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--background);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #74a8ec;
+      outline-offset: 4px;
+    }
+
+    /* ========================================
+       NAVIGATION
+    ======================================== */
+
+    .navbar {
+      background-color: var(--navy) !important;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar-brand h4 {
+      font-weight: 600;
+      letter-spacing: -0.4px;
+    }
+
+    .navbar-dark .navbar-nav .nav-link {
+      color: rgba(255, 255, 255, 0.82);
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .navbar-dark .navbar-nav .nav-link:hover {
+      color: white;
+    }
+
+    /* ========================================
+       CAROUSEL
+
+       Original image dimensions, classes,
+       positioning, and aspect ratios are
+       controlled by the existing CSS files.
+
+       No image resizing rules added.
+    ======================================== */
+
+    .carousel {
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    }
+
+    .carousel-indicators li {
+      transition: opacity 0.2s ease;
+    }
+
+    /* ========================================
+       ACADEMIC PROFILE
+    ======================================== */
+
+    .academic-profile {
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Helvetica, Arial, sans-serif;
+
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 30px;
+      margin-bottom: 25px;
+    }
+
+    .eyebrow {
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .profile-name {
+      color: var(--dark-navy);
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 650;
+      line-height: 1.2;
+      letter-spacing: -1.2px;
+      margin-bottom: 10px;
+    }
+
+    .profile-position {
+      color: var(--navy);
+      font-size: 19px;
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+
+    .profile-affiliation {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 22px;
+    }
+
+    .profile-affiliation a {
+      color: var(--navy);
+    }
+
+    .profile-divider {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 22px 0;
+    }
+
+    .profile-description {
+      color: #435268;
+      font-size: 15px;
+      line-height: 1.85;
+      margin-bottom: 18px;
+    }
+
+    .profile-description a {
+      color: var(--navy);
+      font-weight: 500;
+      overflow-wrap: anywhere;
+    }
+
+    .profile-description a:hover {
+      color: var(--blue);
+    }
+
+    /* ========================================
+       RESEARCH INTERESTS
+    ======================================== */
+
+    .research-label {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .research-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 15px 0 25px;
+    }
+
+    .research-tag {
+      background: var(--light-blue);
+      color: var(--navy);
+      border-radius: 5px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    /* ========================================
+       PROFILE BUTTONS
+    ======================================== */
+
+    .profile-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .academic-button {
+      display: inline-block;
+      padding: 10px 17px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+      transition: background-color 0.2s ease,
+                  transform 0.2s ease;
+    }
+
+    .academic-button:hover {
+      text-decoration: none;
+      transform: translateY(-2px);
+    }
+
+    .button-primary {
+      background: var(--navy);
+      border: 1px solid var(--navy);
+      color: white;
+    }
+
+    .button-primary:hover {
+      background: var(--dark-navy);
+      color: white;
+    }
+
+    .button-outline {
+      background: white;
+      border: 1px solid var(--border);
+      color: var(--navy);
+    }
+
+    .button-outline:hover {
+      background: var(--light-blue);
+      color: var(--navy);
+      border-color: #b8cce6;
+    }
+
+    /* ========================================
+       HOMEPAGE CONTENT SECTIONS
+    ======================================== */
+
+    .homepage-content {
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+
+    .homepage-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+      margin-bottom: 25px;
+    }
+
+    .homepage-section-title {
+      color: var(--navy);
+      font-size: 23px;
+      font-weight: 650;
+      letter-spacing: -0.5px;
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* ========================================
+       FEATURED PUBLICATION
+    ======================================== */
+
+    .publication-status {
+      display: inline-block;
+      background: #eaf3ed;
+      color: #28633d;
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: 4px;
+      padding: 5px 10px;
+      margin-bottom: 12px;
+    }
+
+    .featured-publication-title {
+      font-size: 21px;
+      line-height: 1.5;
+      font-weight: 650;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .featured-publication-authors {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #435268;
+      margin-bottom: 6px;
+    }
+
+    .featured-publication-authors strong {
+      color: var(--navy);
+    }
+
+    .featured-publication-journal {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .featured-publication-description {
+      color: #435268;
+      font-size: 14px;
+      line-height: 1.8;
+      margin-bottom: 18px;
+    }
+
+    /* ========================================
+       RESEARCH AREAS
+    ======================================== */
+
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+
+    .research-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 20px;
+    }
+
+    .research-number {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .research-card h3 {
+      font-size: 16px;
+      line-height: 1.5;
+      font-weight: 650;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .research-card p {
+      color: #435268;
+      font-size: 13px;
+      line-height: 1.8;
+      margin-bottom: 0;
+    }
+
+    /* ========================================
+       ACADEMIC BACKGROUND
+    ======================================== */
+
+    .academic-entry {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 5px 15px;
+      padding: 17px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .academic-entry:first-of-type {
+      padding-top: 0;
+    }
+
+    .academic-entry:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .academic-institution {
+      font-size: 16px;
+      font-weight: 650;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .academic-degree {
+      color: var(--navy);
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .academic-location {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 0;
+    }
+
+    .academic-date {
+      background: var(--light-blue);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    /* ========================================
+       CONTACT SECTION
+    ======================================== */
+
+    .contact-panel {
+      background: linear-gradient(
+        125deg,
+        var(--dark-navy),
+        var(--navy)
+      );
+
+      color: white;
+      border-radius: 10px;
+      padding: 30px;
+      margin-bottom: 30px;
+    }
+
+    .contact-panel h2 {
+      color: white;
+      font-size: 24px;
+      font-weight: 650;
+      letter-spacing: -0.5px;
+      margin-bottom: 14px;
+    }
+
+    .contact-panel p {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #dceaff;
+      margin-bottom: 20px;
+    }
+
+    .contact-panel .academic-button {
+      background: white;
+      color: var(--navy);
+      overflow-wrap: anywhere;
+      max-width: 100%;
+    }
+
+    .contact-panel .academic-button:hover {
+      background: var(--light-blue);
+    }
+
+    /* ========================================
+       FOOTER
+    ======================================== */
+
+    .site-footer {
+      background: white;
+      border-top: 1px solid var(--border);
+      padding: 30px 25px;
+      margin-top: 40px;
+
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+
+    .footer-inner {
+      max-width: 1150px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .footer-name {
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    .footer-description {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: 12px;
+      margin-bottom: 15px;
+    }
+
+    .footer-credit {
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .site-footer a {
+      color: var(--navy);
+    }
+
+    /* ========================================
+       RESPONSIVE DESIGN
+
+       Applies only to new text sections.
+       Existing image rules remain unchanged.
+    ======================================== */
+
+    @media (max-width: 992px) {
+
+      .research-grid {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+    @media (max-width: 767px) {
+
+      .academic-profile {
+        padding: 22px;
+        margin-top: 20px;
+      }
+
+      .homepage-card {
+        padding: 22px;
+      }
+
+      .profile-name {
+        font-size: 30px;
+      }
+
+      .profile-position {
+        font-size: 17px;
+      }
+
+      .profile-description {
+        font-size: 14px;
+      }
+
+      .homepage-section-title {
+        font-size: 21px;
+      }
+
+      .featured-publication-title {
+        font-size: 18px;
+      }
+
+      .contact-panel {
+        padding: 23px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto;
+      }
+
+      .academic-button,
+      .navbar .nav-link {
+        transition: none;
+      }
+
+      .academic-button:hover {
+        transform: none;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body id="top">
+
+  <!-- ======================================
+       MAIN NAVIGATION
+  ======================================= -->
+
+  <header>
+
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top"
+         style="background-color:#0c3d85">
+
+      <a class="navbar-brand brand" href="index.html">
+
+        <h4>Fernando Aguilar Ortega</h4>
+
+      </a>
+
+      <button class="navbar-toggler"
+              type="button"
+              data-toggle="collapse"
+              data-target="#navbarCollapse"
+              aria-controls="navbarCollapse"
+              aria-expanded="false"
+              aria-label="Toggle navigation">
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+      <div class="collapse navbar-collapse nav-image"
+           id="navbarCollapse">
+
+        <ul class="navbar-nav mr-auto">
+
+          <li class="nav-item">
+            <a class="nav-link"
+               href="research.html">Research</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link"
+               href="publications.html">Publications</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link"
+               href="cv.html">CV</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link"
+               href="teaching.html">Teaching</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link"
+               href="mentoring.html">Mentoring</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link"
+               href="diversity.html">Diversity</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link"
+               href="resources.html">Resources</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link"
+               href="contact.html">Contact</a>
+          </li>
+
+        </ul>
+
       </div>
-        <!-- START THE FEATURETTES -->
-        <div class="row featurette">
-          <div class="col-md-1"></div>
-          <div class="col-md-2 featurette-img">
-            <img class="featurette-image img-fluid mx-auto" src="/resources/icon.png" alt="Generic placeholder image">
-          </div>
-          <div class="col-md-8">
-            <h2 class="featurette-heading-right">Greetings <span class="text-muted">and Welcome!</span> </h2>
-           <p class="featurette-style-right">
-  Hello, my name is Fernando Aguilar Ortega, and I am a third-year Neuroscience PhD candidate at 
-  <a href="https://www.bcm.edu/education/graduate-school-of-biomedical-sciences">Baylor College of Medicine</a>. 
-  I earned my Bachelor of Arts from 
-  <a href="https://wp.stolaf.edu/">St. Olaf College</a>, where I double majored in Psychology and Biology with a concentration in Neuroscience.
-  
-  My research focuses on understanding the neural circuit mechanisms underlying psychosis in disorders such as schizophrenia and bipolar disorder. I am particularly interested in how disruptions in large-scale brain network organization contribute to alterations in perception, thought, and cognition.
-  
-  In the <a href="https://heilbronnerlab.umn.edu/">Heilbronner Lab</a>, I use a cross-species approach that integrates anatomical tract-tracing, diffusion MRI, and intracranial electrophysiology to examine how brain networks are organized and how their interactions may become dysregulated in psychiatric illness.
-  
-  I am always eager to connect with fellow researchers, exchange ideas, and explore opportunities for collaboration. If you would like to connect, please feel free to reach out at 
-  <a href="mailto:fernando.ortega@bcm.edu">fernando.ortega@bcm.edu</a>.
-</p>
 
-              
-            </a></p>
+    </nav>
+
+  </header>
+
+  <main role="main">
+
+    <!-- ====================================
+         ORIGINAL IMAGE CAROUSEL
+
+         All original images and image classes
+         have been preserved.
+    ===================================== -->
+
+    <div id="myCarousel"
+         class="carousel slide"
+         data-ride="carousel">
+
+      <ol class="carousel-indicators">
+
+        <li data-target="#myCarousel"
+            data-slide-to="0"
+            class="active"></li>
+
+        <li data-target="#myCarousel"
+            data-slide-to="1"></li>
+
+        <li data-target="#myCarousel"
+            data-slide-to="2"></li>
+
+      </ol>
+
+      <div class="carousel-inner">
+
+        <!-- FIRST SLIDE -->
+
+        <div class="carousel-item active">
+
+          <img class="first-slide"
+               src="/resources/slide1.png"
+               alt="Neuroscience research">
+
+          <div class="container">
+
+            <div class="carousel-caption text-left">
+
+              <!-- Original empty caption retained. -->
+
+            </div>
+
           </div>
-          <div class="col-md-1"></div>
+
         </div>
-        <hr>
-        <div class="row featurette">
-          <div class="col-md-1"></div>
-          <div class="col-md-8">
-            <h4 class="featurette-heading"> <span class="text-muted"></span></h4>
-            <p class="featurette-style">
+
+        <!-- SECOND SLIDE -->
+
+        <div class="carousel-item">
+
+          <img class="second-slide"
+               src="/resources/DLC.png"
+               alt="Computational and behavioral neuroscience">
+
+          <div class="container">
+
+            <div class="carousel-caption text-left">
+
+              <!-- Original empty caption retained. -->
+
+            </div>
+
           </div>
-          <div class="col-md-2 featurette-img">
-            <img class="featurette-image img-fluid mx-auto" src="/resources/logo.png" alt="Generic placeholder image">
-          </div>
-          <div class="col-md-1">
+
         </div>
+
+        <!-- THIRD SLIDE -->
+
+        <div class="carousel-item">
+
+          <img class="third-slide"
+               src="/resources/Minds.png"
+               alt="MINDS neuroscience research training program">
+
+          <div class="container">
+
+            <div class="carousel-caption text-left">
+
+              <!-- Original empty caption retained. -->
+
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
-        <hr class="featurette-divider">
-    
-    
-        <!-- /END THE FEATURETTES -->
-      </div><!-- /.container -->
 
-      <!-- FOOTER -->
-      <footer class="container">
-        <p class="float-right"><a href="#">Back to top</a></p>
-      <p><small>Website created in collaboration with <a href="https://www.linkedin.com/in/andrewduynguyen/">Andrew D. Nguyen</a></small></p>
-      </footer>
+      <!-- CAROUSEL CONTROLS -->
 
-    </body>
+      <a class="carousel-control-prev"
+         href="#myCarousel"
+         role="button"
+         data-slide="prev">
 
+        <span class="carousel-control-prev-icon"
+              aria-hidden="true"></span>
 
-    <!-- Bootstrap core JavaScript
-    ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js" integrity="sha384-vFJXuSJphROIrBnz7yo7oB41mKfc8JzQZiCq4NCceLEaO4IHwicKwpJf9c9IpFgh" crossorigin="anonymous"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.min.js" integrity="sha384-alpBpkh1PFOepccYVYDB4do5UnbKysX5WZXm3XxPqe5iKTfUKjNkCk9SaVuEZflJ" crossorigin="anonymous"></script>
+        <span class="sr-only">Previous</span>
 
-  </body>
+      </a>
+
+      <a class="carousel-control-next"
+         href="#myCarousel"
+         role="button"
+         data-slide="next">
+
+        <span class="carousel-control-next-icon"
+              aria-hidden="true"></span>
+
+        <span class="sr-only">Next</span>
+
+      </a>
+
+      <hr>
+
+    </div>
+
+    <!-- ====================================
+         ACADEMIC PROFILE
+
+         Original Bootstrap column widths
+         and profile image classes preserved.
+    ===================================== -->
+
+    <div class="row featurette">
+
+      <div class="col-md-1"></div>
+
+      <!-- ORIGINAL PROFILE PICTURE -->
+
+      <div class="col-md-2 featurette-img">
+
+        <img class="featurette-image img-fluid mx-auto"
+             src="/resources/icon.png"
+             alt="Fernando Aguilar Ortega">
+
+      </div>
+
+      <!-- UPDATED BIOGRAPHY -->
+
+      <div class="col-md-8">
+
+        <section class="academic-profile">
+
+          <p class="eyebrow">
+            Welcome to my academic website
+          </p>
+
+          <h1 class="profile-name">
+            Fernando Aguilar Ortega
+          </h1>
+
+          <p class="profile-position">
+            Neuroscience Ph.D. Candidate
+          </p>
+
+          <p class="profile-affiliation">
+
+            <a href="https://www.bcm.edu/education/graduate-school-of-biomedical-sciences"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              Baylor College of Medicine
+
+            </a>
+
+            &middot;
+
+            <a href="https://heilbronnerlab.umn.edu/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              Heilbronner Laboratory
+
+            </a>
+
+            <br>
+
+            Houston, Texas, United States
+
+          </p>
+
+          <hr class="profile-divider">
+
+          <p class="profile-description">
+
+            Hello and welcome! I am a third-year Neuroscience
+            Ph.D. candidate at Baylor College of Medicine,
+            working under the mentorship of Dr. Sarah R.
+            Heilbronner.
+
+            I earned my Bachelor of Arts from
+
+            <a href="https://wp.stolaf.edu/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              St. Olaf College
+
+            </a>,
+
+            where I double majored in Biology and Psychology
+            with a concentration in Neuroscience.
+
+          </p>
+
+          <p class="profile-description">
+
+            My research focuses on understanding the neural
+            circuit mechanisms underlying psychosis in
+            psychiatric disorders such as schizophrenia and
+            bipolar disorder.
+
+            I am particularly interested in how disruptions
+            in large-scale brain network organization contribute
+            to alterations in perception, thought, and cognition.
+
+          </p>
+
+          <p class="profile-description">
+
+            My work centers on the structural and functional
+            organization of the posteromedial cortex, including
+            the posterior cingulate cortex, a major hub of the
+            default mode network.
+
+            I use a cross-species approach that integrates
+            anatomical tract-tracing, diffusion MRI, intracranial
+            electrophysiology, and computational neuroanatomy
+            to investigate how brain networks are organized
+            and how their interactions may become dysregulated
+            in psychiatric illness.
+
+          </p>
+
+          <p class="profile-description">
+
+            Before beginning my doctoral studies, I completed
+            a two-year NIH-supported postbaccalaureate research
+            program through the Minnesota Inclusive Neuroscience
+            Development Scholars (MINDS) Program at the
+            University of Minnesota.
+
+          </p>
+
+          <hr class="profile-divider">
+
+          <!-- RESEARCH INTERESTS -->
+
+          <p class="research-label">
+            Research Interests
+          </p>
+
+          <div class="research-tags">
+
+            <span class="research-tag">
+              Neuroanatomy
+            </span>
+
+            <span class="research-tag">
+              Brain Connectivity
+            </span>
+
+            <span class="research-tag">
+              Diffusion MRI
+            </span>
+
+            <span class="research-tag">
+              Anatomical Tract-Tracing
+            </span>
+
+            <span class="research-tag">
+              Posteromedial Cortex
+            </span>
+
+            <span class="research-tag">
+              Default Mode Network
+            </span>
+
+            <span class="research-tag">
+              Psychosis
+            </span>
+
+            <span class="research-tag">
+              Computational Neuroscience
+            </span>
+
+          </div>
+
+          <!-- QUICK LINKS -->
+
+          <div class="profile-actions">
+
+            <a class="academic-button button-primary"
+               href="research.html">
+
+              Explore My Research &#8594;
+
+            </a>
+
+            <a class="academic-button button-outline"
+               href="publications.html">
+
+              Publications
+
+            </a>
+
+            <a class="academic-button button-outline"
+               href="cv.html">
+
+              Curriculum Vitae
+
+            </a>
+
+            <a class="academic-button button-outline"
+               href="https://orcid.org/0009-0004-8784-3920"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              ORCID &#8599;
+
+            </a>
+
+          </div>
+
+        </section>
+
+      </div>
+
+      <div class="col-md-1"></div>
+
+    </div>
+
+    <!-- ====================================
+         FEATURED PUBLICATION
+
+         Original logo and Bootstrap columns
+         are preserved.
+    ===================================== -->
+
+    <div class="row featurette">
+
+      <div class="col-md-1"></div>
+
+      <div class="col-md-8 homepage-content">
+
+        <section class="homepage-card">
+
+          <h2 class="homepage-section-title">
+            Featured Publication
+          </h2>
+
+          <span class="publication-status">
+
+            Accepted for Publication
+
+          </span>
+
+          <h3 class="featured-publication-title">
+
+            Fiber pathways of the posterior cingulate cortex
+
+          </h3>
+
+          <p class="featured-publication-authors">
+
+            <strong>Ortega, F. A.</strong>,
+            Hayday, E., &amp; Heilbronner, S. R. (2027).
+
+          </p>
+
+          <p class="featured-publication-journal">
+
+            <em>Cerebral Cortex.</em>
+
+            <br>
+
+            Accepted for publication November 17, 2026.
+
+          </p>
+
+          <p class="featured-publication-description">
+
+            This study investigates the structural organization
+            of posterior cingulate cortex fiber pathways using
+            nonhuman primate anatomical tract-tracing.
+
+            By comparing volumetric and connectionist approaches
+            to white matter tract definitions, we examine how
+            anatomical organization informs our understanding
+            of brain connectivity and the interpretation of
+            diffusion MRI tractography.
+
+          </p>
+
+          <a class="academic-button button-outline"
+             href="publications.html">
+
+            View All Publications &#8594;
+
+          </a>
+
+        </section>
+
+      </div>
+
+      <!-- ORIGINAL LOGO -->
+
+      <div class="col-md-2 featurette-img">
+
+        <img class="featurette-image img-fluid mx-auto"
+             src="/resources/logo.png"
+             alt="Logo">
+
+      </div>
+
+      <div class="col-md-1"></div>
+
+    </div>
+
+    <!-- ====================================
+         RESEARCH AREAS
+    ===================================== -->
+
+    <div class="row homepage-content">
+
+      <div class="col-md-1"></div>
+
+      <div class="col-md-10">
+
+        <section class="homepage-card">
+
+          <h2 class="homepage-section-title">
+            Research Focus
+          </h2>
+
+          <div class="research-grid">
+
+            <!-- RESEARCH AREA 01 -->
+
+            <article class="research-card">
+
+              <p class="research-number">01</p>
+
+              <h3>
+                Structural Neuroanatomy
+              </h3>
+
+              <p>
+
+                Characterizing the anatomical organization
+                of white matter pathways and cortical
+                connections, with particular emphasis on
+                the posteromedial and posterior cingulate
+                cortices.
+
+              </p>
+
+            </article>
+
+            <!-- RESEARCH AREA 02 -->
+
+            <article class="research-card">
+
+              <p class="research-number">02</p>
+
+              <h3>
+                Brain Network Connectivity
+              </h3>
+
+              <p>
+
+                Investigating how anatomical connectivity
+                supports large-scale functional brain
+                networks through the integration of
+                tract-tracing, diffusion MRI, and
+                electrophysiological approaches.
+
+              </p>
+
+            </article>
+
+            <!-- RESEARCH AREA 03 -->
+
+            <article class="research-card">
+
+              <p class="research-number">03</p>
+
+              <h3>
+                Neural Circuits of Psychosis
+              </h3>
+
+              <p>
+
+                Examining how alterations in brain network
+                organization and circuit interactions
+                may contribute to disturbances in perception,
+                cognition, and thought in psychiatric illness.
+
+              </p>
+
+            </article>
+
+          </div>
+
+          <a class="academic-button button-outline"
+             href="research.html">
+
+            Learn More About My Research &#8594;
+
+          </a>
+
+        </section>
+
+      </div>
+
+      <div class="col-md-1"></div>
+
+    </div>
+
+    <!-- ====================================
+         ACADEMIC BACKGROUND
+    ===================================== -->
+
+    <div class="row homepage-content">
+
+      <div class="col-md-1"></div>
+
+      <div class="col-md-10">
+
+        <section class="homepage-card">
+
+          <h2 class="homepage-section-title">
+            Academic Background
+          </h2>
+
+          <!-- BAYLOR COLLEGE OF MEDICINE -->
+
+          <div class="academic-entry">
+
+            <div>
+
+              <h3 class="academic-institution">
+                Baylor College of Medicine
+              </h3>
+
+              <p class="academic-degree">
+                Ph.D. Candidate in Neuroscience
+              </p>
+
+              <p class="academic-location">
+                Houston, Texas
+              </p>
+
+            </div>
+
+            <span class="academic-date">
+
+              2024 &ndash; Present
+
+            </span>
+
+          </div>
+
+          <!-- UNIVERSITY OF MINNESOTA -->
+
+          <div class="academic-entry">
+
+            <div>
+
+              <h3 class="academic-institution">
+                University of Minnesota
+              </h3>
+
+              <p class="academic-degree">
+
+                Minnesota Inclusive Neuroscience Development
+                Scholars (MINDS)
+
+              </p>
+
+              <p class="academic-location">
+                Minneapolis, Minnesota
+              </p>
+
+            </div>
+
+            <span class="academic-date">
+
+              2022 &ndash; 2024
+
+            </span>
+
+          </div>
+
+          <!-- ST. OLAF COLLEGE -->
+
+          <div class="academic-entry">
+
+            <div>
+
+              <h3 class="academic-institution">
+                St. Olaf College
+              </h3>
+
+              <p class="academic-degree">
+
+                B.A. in Biology and Psychology,
+                Concentration in Neuroscience
+
+              </p>
+
+              <p class="academic-location">
+                Northfield, Minnesota
+              </p>
+
+            </div>
+
+            <span class="academic-date">
+
+              2018 &ndash; 2022
+
+            </span>
+
+          </div>
+
+          <div style="margin-top: 22px;">
+
+            <a class="academic-button button-outline"
+               href="cv.html">
+
+              View Full Curriculum Vitae &#8594;
+
+            </a>
+
+          </div>
+
+        </section>
+
+      </div>
+
+      <div class="col-md-1"></div>
+
+    </div>
+
+    <!-- ====================================
+         CONTACT AND COLLABORATION
+    ===================================== -->
+
+    <div class="row homepage-content">
+
+      <div class="col-md-1"></div>
+
+      <div class="col-md-10">
+
+        <section class="contact-panel">
+
+          <h2>Let's Connect</h2>
+
+          <p>
+
+            I am always interested in connecting with fellow
+            researchers, exchanging ideas, and exploring
+            opportunities for collaboration.
+
+            Whether your interests are in neuroscience,
+            neuroimaging, computational methods, or scientific
+            mentorship, I would be happy to hear from you.
+
+          </p>
+
+          <div class="profile-actions">
+
+            <a class="academic-button"
+               href="mailto:fernando.ortega@bcm.edu">
+
+              Email Me
+
+            </a>
+
+            <a class="academic-button"
+               href="contact.html">
+
+              Contact Information &#8594;
+
+            </a>
+
+          </div>
+
+          <p style="margin-top: 18px; margin-bottom: 0;">
+
+            fernando.ortega@bcm.edu
+
+          </p>
+
+        </section>
+
+      </div>
+
+      <div class="col-md-1"></div>
+
+    </div>
+
+  </main>
+
+  <!-- ======================================
+       FOOTER
+  ======================================= -->
+
+  <footer class="site-footer">
+
+    <div class="footer-inner">
+
+      <div>
+
+        <p class="footer-name">
+          Fernando Aguilar Ortega
+        </p>
+
+        <p class="footer-description">
+
+          Neuroscience Ph.D. Candidate
+
+          <br>
+
+          Baylor College of Medicine
+
+          <br>
+
+          Houston, Texas, United States
+
+        </p>
+
+        <div class="footer-links">
+
+          <a href="research.html">Research</a>
+
+          <a href="publications.html">Publications</a>
+
+          <a href="cv.html">CV</a>
+
+          <a href="https://orcid.org/0009-0004-8784-3920"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            ORCID
+
+          </a>
+
+          <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p class="footer-credit">
+
+          &copy; <span id="currentYear">2026</span>
+          Fernando Aguilar Ortega.
+
+          <br>
+
+          Website originally created in collaboration with
+
+          <a href="https://www.linkedin.com/in/andrewduynguyen/"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            Andrew D. Nguyen
+
+          </a>.
+
+        </p>
+
+      </div>
+
+      <a class="academic-button button-outline"
+         href="#top">
+
+        Back to top &#8593;
+
+      </a>
+
+    </div>
+
+  </footer>
+
+  <!-- ======================================
+       BOOTSTRAP JAVASCRIPT
+
+       Original carousel functionality retained.
+       Duplicate jQuery script removed.
+  ======================================= -->
+
+  <script
+    src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/E9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+    crossorigin="anonymous">
+  </script>
+
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js"
+    integrity="sha384-vFJXuSJphROIrBnz7yo7oB41mKfc8JzQZiCq4NCceLEaO4IHwicWkpJf9c9IpFgh"
+    crossorigin="anonymous">
+  </script>
+
+  <script
+    src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.min.js"
+    integrity="sha384-alpBpkh1PFOepccYVYDB4do5UnbKysX5WZXm3XxPqe5iKTfUKjNkCk9SaVuEZflJ"
+    crossorigin="anonymous">
+  </script>
+
+  <script>
+
+    // Automatically update copyright year.
+
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+  </script>
+
+</body>
+
 </html>
